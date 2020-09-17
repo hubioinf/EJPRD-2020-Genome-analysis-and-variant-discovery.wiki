@@ -36,7 +36,7 @@ In this hands-on practice we will introduce the Linux/Bash environment and basic
 
 ## **Contact:**
 
-gulsahhdal@gmail.com, idilyet@gmail.com
+gulsahhdal@gmail.com, idilyet@gmail.com, cankosukcu@gmail.com
 
 
 ## **Organized by:**
