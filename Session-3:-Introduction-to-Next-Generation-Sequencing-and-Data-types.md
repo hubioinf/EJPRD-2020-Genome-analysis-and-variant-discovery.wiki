@@ -1,0 +1,1 @@
+## **Introduction to Next Generation Sequencing and Data types**
