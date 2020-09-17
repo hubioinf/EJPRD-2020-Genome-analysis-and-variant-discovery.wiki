@@ -1,1 +1,1 @@
-# **Read mapping and variant discovery**
+## **Read mapping and variant discovery**
