@@ -1,5 +1,6 @@
 # **Welcome to the genome analysis and variant discovery workshop in EJPRD 2020!**
 ****
+
 In this hands-on practice we will introduce the Linux/Bash environment and basic commands including listing, copying and moving the files. Next, we will present the file formats that are used to store the raw and intermediate Next Generation Sequencing files as well as genomic variant data. We will demonstrate how to analyze the raw genome sequence data including the quality control, mapping to the reference genome and genomic variant discovery steps.
 ## **Date and Place**
 
@@ -31,3 +32,9 @@ In this hands-on practice we will introduce the Linux/Bash environment and basic
 **Can Koşukcu**, Hacettepe University, Department of Bioinformatics, Ankara, Turkey
 
 **Gülşah Merve Kılınç**, Hacettepe University, Department of Bioinformatics, Ankara, Turkey
+
+
+# **Organized by:**
+
+Acibadem University, Istanbul, Turkey and European Joint Programme Rare Diseases (EJPRD)
+
