@@ -34,6 +34,11 @@ In this hands-on practice we will introduce the Linux/Bash environment and basic
 **Gülşah Merve Kılınç**, Hacettepe University, Department of Bioinformatics, Ankara, Turkey
 
 
+## **Contact:**
+
+gulsahhdal@gmail.com, idilyet@gmail.com
+
+
 ## **Organized by:**
 
 Acibadem University, Istanbul, Turkey and European Joint Programme Rare Diseases (EJPRD)
