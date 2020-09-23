@@ -20,7 +20,7 @@ In this hands-on practice we will introduce the Linux/Bash environment and basic
 
 **17:00-17:30** Introduction to NGS & Data types
 
-**17:30-18:30** Read mapping and variant (SNP/Indel) discovery in whole genome sequence data
+**17:30-18:30** Read mapping and variant genotypingy in next generation sequencing data
 
 
 ## **Instructors**
