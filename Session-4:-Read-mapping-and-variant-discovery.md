@@ -200,7 +200,7 @@ Visualise the bam file:
 
 **Step 8: Genotype GVCF:**
 
-/softw/gatk/gatk GenotypeGVCFs -R hs37d5_chr22.fa --variant mysample.raw.vcf -O mysample.vcf
+`/softw/gatk/gatk GenotypeGVCFs -R hs37d5_chr22.fa --variant mysample.raw.vcf -O mysample.vcf`
 
 
 --------------------------------------------------------------------
