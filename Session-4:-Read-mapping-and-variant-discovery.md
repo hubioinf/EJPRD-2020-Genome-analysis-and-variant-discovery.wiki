@@ -94,14 +94,70 @@ _**hs37d5_chr22.fa**_
 
 --------------------------------------------------------------------
 
+**Softwares:**
+
+**bwa:** /softw/bwa/bwa
+
+**samools: ** /softw/samtools/samtools
+
+**picard:** /softw/picard.jar
+
+**GATK:** /softw/gatk/gatk
+
+--------------------------------------------------------------------
 **Step 1: Index the Reference Genome:**
 
+* _Generate the index files for mapping using bwa:_
+
+`/softw/bwa/bwa index -a bwtsw hs37d5_chr22.fa `
+
+* _Generate index files for picard and GATK:_
+
+`/softw/samtools/samtools faidx hs37d5_chr22.fa `
+
+* _Generate the dictionary for GATK:_
+
+`java -jar /softw/picard.jar CreateSequenceDictionary REFERENCE=hs37d5_chr22.fa OUTPUT=hs37d5_chr22.dict` 
 
 
+`ls`
+
+hs37d5_chr22.fa
+
+hs37d5_chr22.dict
+
+hs37d5_chr22.fa.amb
+
+hs37d5_chr22.fa.bwt
+hs37d5_chr22.fa.pac
+
+hs37d5_chr22.fa.ann
+
+hs37d5_chr22.fa.fai
+
+hs37d5_chr22.fa.sa
+
+mysample_1.fastq
+mysample_2.fastq
+
+--------------------------------------------------------------------
+
+**Step 2: Map your sequencing reads to the reference genome:**
+
+`/softw/bwa/bwa aln -q 15 -f mysample_1.sai  hs37d5_chr22.fa mysample_1.fastq `
+
+`/softw/bwa/bwa aln -q 15 -f mysample_2.sai  hs37d5_chr22.fa mysample_2.fastq `
+
+`/softw/bwa/bwa sampe -f mysample.sam hs37d5_chr22.fa mysample_1.sai mysample_2.sai mysample_1.fastq mysample_2.fastq `
 
 
+**Output of this step is -> mysample.sam**
 
+**Let's try to view the sam file:**
 
+`less mysample.sam`
 
+`/softw/samtools/samtools view -h mysample.sam`
 
+--------------------------------------------------------------------
 
