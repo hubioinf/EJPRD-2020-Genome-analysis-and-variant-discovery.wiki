@@ -151,13 +151,67 @@ mysample_2.fastq
 `/softw/bwa/bwa sampe -f mysample.sam hs37d5_chr22.fa mysample_1.sai mysample_2.sai mysample_1.fastq mysample_2.fastq `
 
 
-**Output of this step is -> mysample.sam**
+**Output of this step is ->** mysample.sam
 
-**Let's try to view the sam file:**
+Visualise the sam file:
 
 `less mysample.sam`
 
-`/softw/samtools/samtools view -h mysample.sam`
+`/softw/samtools/samtools view -h mysample.sam | less`
 
 --------------------------------------------------------------------
+
+**Step 3: Convert alignment file to a binary file (sam to bam):**
+
+`/softw/samtools/samtools view -bS mysample.sam > mysample.bam`
+
+Visualise the bam file:
+
+`/softw/samtools/samtools view -h mysample.bam | less`
+
+--------------------------------------------------------------------
+
+**Step 4: Sort and index the bam file:**
+
+`/softw/samtools/samtools sort mysample.bam -o mysample.sorted.bam `
+
+`/softw/samtools/samtools index mysample.sorted.bam `
+
+--------------------------------------------------------------------
+
+**Step 5: Mark and remove the PCR Duplicates:**
+
+`java -jar /softw/picard.jar MarkDuplicates INPUT=mysample.sorted.bam OUTPUT=mysample.sorted.nodup.bam METRICS_FILE=mysample.sorted.duplicate.metrics REMOVE_DUPLICATES=true ASSUME_SORTED=true VALIDATION_STRINGENCY=LENIENT `
+
+--------------------------------------------------------------------
+
+**Step 6: Add Read Group Info:**
+
+`java -jar /softw/picard.jar AddOrReplaceReadGroups I=mysample.sorted.nodup.bam O=mysample.sorted.nodup.RG.bam SORT_ORDER=coordinate RGID=foo RGLB=lib1 RGPU=foo RGPL=illumina RGSM=Sample1 CREATE_INDEX=True`
+
+
+--------------------------------------------------------------------
+
+**Step 7: HaplotypeCaller:**
+
+`/softw/gatk/gatk HaplotypeCaller -R hs37d5_chr22.fa -I mysample.sorted.nodup.RG.bam --max-alternate-alleles 2 --emit-ref-confidence GVCF -O mysample.raw.vcf`
+
+--------------------------------------------------------------------
+
+**Step 8: Genotype GVCF:**
+
+/softw/gatk/gatk GenotypeGVCFs -R hs37d5_chr22.fa --variant mysample.raw.vcf -O mysample.vcf
+
+
+--------------------------------------------------------------------
+
+**Step 9: Filter the variants:**
+
+`/softw/gatk/gatk VariantFiltration --variant mysample.vcf -R hs37d5_chr22.fa -O mysample.filtered.vcf --filter-expression "DP < 6 " --filter-name "LowCoverage" --filter-expression "QUAL < 10.0 " --filter-name "VeryLowQual"`
+
+
+**Output:** mysample.filtered.vcf
+
+`grep PASS mysample.filtered.vcf | less`
+
 
