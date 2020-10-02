@@ -1,3 +1,0 @@
-Spyder
-Python
-Biopython
