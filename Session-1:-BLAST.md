@@ -1,5 +1,5 @@
 ## **BLAST**
-In this session, we will learn nuleotide BLAST with Biopython 
+In this session, we will learn nucleotide BLAST with Biopython 
 
 #### **Dependencies:**
 Spyder, Python, Biopython, Blast
