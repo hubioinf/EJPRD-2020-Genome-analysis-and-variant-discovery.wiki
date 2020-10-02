@@ -2,6 +2,22 @@
 ****
 
 In this hands-on practice we will introduce the Linux/Bash environment and basic commands including listing, copying and moving the files. Next, we will present the file formats that are used to store the raw and intermediate Next Generation Sequencing files as well as genomic variant data. We will demonstrate how to analyze the raw genome sequence data including the quality control, mapping to the reference genome and genomic variant discovery steps.
+
+## **Perquisites**
+
+Before the course session you should have a proper application/operation system that's up and running.
+
+1)If you're using MAC OS/X (apple) computer it has an *NIX type operation system. So just type terminal in the search. When a white/black terminal pops-up just type ssh userX@46.221.3.123  -p 2222 and when the system asks it wants to add this to your known list you should type yes and then you should type the password you received in the email and your user number instead of X.
+
+NOTE:When you're typing the password, cursor won't be moving and it will be like you're not typing (empty field)! Despite that, please just keep writing the password anyway and hit enter and you will be inside the course's server! Well done!
+
+example: user1@46.221.3.123 -p 2222
+
+
+
+
+
+
 ## **Date and Place**
 
 **Date:** 12 October 2020
