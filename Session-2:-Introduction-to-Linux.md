@@ -1,11 +1,11 @@
 ## **Introduction to Linux**
 
-In this session, we will learn Linux command line.
+In this session, we will learn the Linux command line.
 
 1) Open the terminal application in your computer. For this you should have completed the Prerequisites task.
  https://github.com/hubioinf/EJPRD-2020-Genome-analysis-and-variant-discovery/wiki
 
-2) You already recevied your user number and relevant password in your email.
+2) You already recevied your user number and relevant password in your email. (user1, user2 etc.)
 
 example: ssh userX@46.221.3.123 -p 2222 
 
@@ -16,6 +16,7 @@ password: your given password
 >ls
 
 This Lists directory contents in your home folder
+we have a file "samplefile"
 
 4) Now let's go back one folder
 >cd ..
@@ -56,7 +57,20 @@ OR
 
 *this is more excel look, right?
 
-8) to select one column from file (also see awk for more options)
+8) copy or move files from one location to another/duplicate files
+
+> a) cp samplefile samplefile2
+
+> b) ls
+
+now we have 2 samplefiles with different names
+*you can also copy the file to a different location
+*please do not use move (mc) unless you need to. This might cause a corraotion whne moving to a new location w/o back-up!
+
+> c) Let's remove the duplicate file
+
+
+8) To select one column from file (also see awk for more options)
 
 >cut -d "\t" samplefile
 
