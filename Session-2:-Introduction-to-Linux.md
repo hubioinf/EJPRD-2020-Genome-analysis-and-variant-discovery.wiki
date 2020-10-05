@@ -71,7 +71,7 @@ now we have 2 samplefiles with different names
 
 > a) rm samplefile2
 
-*please becarefuk while using remove because there's no turning back from this. DO NOT USE rm and * together ever. for folders you need to use rm -rf
+*please becareful while using remove because there's no turning back from this. DO NOT USE rm and * together ever. For removing folders you need to use rm -rf
 
 > b) ls
 
@@ -90,11 +90,21 @@ now we concenate the sample file twice
 
 > wc samplefile_new
 
-We have doubled the lines
+We have doubled the lines, Great!
 
-• echo - Displays arguments to the screen.
-• man - Displays the online manual.
-• exit/logout - Exits the shell or your current session.
-• clear - Clears the screen.
+10) Displays the online manual. 
 
-4)
+>man cat
+
+11) Clears the screen.
+
+> clear 
+
+12) Let's see what we typed this session 
+
+> history
+
+13) Exits the shell or your current session
+
+> exit/logout 
+
