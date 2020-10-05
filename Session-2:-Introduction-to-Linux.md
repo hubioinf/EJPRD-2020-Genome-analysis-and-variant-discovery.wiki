@@ -55,7 +55,7 @@ OR
 
 >less -S sample file
 
-*this is more excel look, right?
+*this is more like an excel look, right?
 
 8) copy or move files from one location to another/duplicate files
 
@@ -67,17 +67,31 @@ now we have 2 samplefiles with different names
 *you can also copy the file to a different location
 *please do not use move (mc) unless you need to. This might cause a corraotion whne moving to a new location w/o back-up!
 
-> c) Let's remove the duplicate file
+> c) Let's remove the duplicate file (samplefile2)
 
+> a) rm samplefile2
+
+*please becarefuk while using remove because there's no turning back from this. DO NOT USE rm and * together ever. for folders you need to use rm -rf
+
+> b) ls
+
+now we're back to displaying only one file (samplefile)
 
 8) To select one column from file (also see awk for more options)
 
 >cut -d "\t" samplefile
 
+9) Let's Concatenates files. This is mostly useful when different chromosomes files come in different files and you need to cat them one by one.
+> wc samplefile 
+first count the lines in the current file
 
+> cat samplefile samplefile > samplefile_new
+now we concenate the sample file twice
 
+> wc samplefile_new
 
-• cat - Concatenates and displays files.
+We have doubled the lines
+
 • echo - Displays arguments to the screen.
 • man - Displays the online manual.
 • exit/logout - Exits the shell or your current session.
