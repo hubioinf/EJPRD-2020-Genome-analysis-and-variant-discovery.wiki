@@ -64,14 +64,18 @@ OR
 `b) ls`
 
 now we have 2 samplefiles with different names
+
 *you can also copy the file to a different location
-*please do not use move (mc) unless you need to. This might cause a corraotion whne moving to a new location w/o back-up!
+
+*Please do not use move (mc) unless you need to. 
+
+This might cause corruption when moving to a new location w/o back-up!
 
 `c) Let's remove the duplicate file (samplefile2)`
 
 `a) rm samplefile2`
 
-*please becareful while using remove because there's no turning back from this. DO NOT USE rm and * together ever. For removing folders you need to use rm -rf
+*please be careful while using remove because there's no turning back from this. DO NOT USE rm and * together ever. For removing folders you need to use rm -rf
 
 `b) ls`
 
@@ -88,7 +92,7 @@ now we're back to displaying only one file (samplefile)
 first count the lines in the current file
 
 `cat samplefile samplefile > samplefile_new`
-now we concenate the sample file twice
+now we concatenate the sample file twice
 
 `wc samplefile_new`
 
