@@ -33,78 +33,79 @@ This Changes the current directory.
 
 5) You need to see the current working directory 
 
->pwd
+`pwd`
 
 This Displays the present working directory.
 
 6) to inspect an inside of a file
 
->head samplefile
+`head samplefile`
 
 lists the first 10 lines of a particular file
 
->tail samplefile
+`tail samplefile`
 
 lists the last 10 lines of a particular file
 
 7)other options to inspect an inside of a file 
 
->more samplefile
+`more samplefile`
 
 OR
 
->less -S sample file
+`less -S sample file`
 
 *this is more like an excel look, right?
 
 8) copy or move files from one location to another/duplicate files
 
-> a) cp samplefile samplefile2
+`a) cp samplefile samplefile2`
 
-> b) ls
+`b) ls`
 
 now we have 2 samplefiles with different names
 *you can also copy the file to a different location
 *please do not use move (mc) unless you need to. This might cause a corraotion whne moving to a new location w/o back-up!
 
-> c) Let's remove the duplicate file (samplefile2)
+`c) Let's remove the duplicate file (samplefile2)`
 
-> a) rm samplefile2
+`a) rm samplefile2`
 
 *please becareful while using remove because there's no turning back from this. DO NOT USE rm and * together ever. For removing folders you need to use rm -rf
 
-> b) ls
+`b) ls`
 
 now we're back to displaying only one file (samplefile)
 
 8) To select one column from file (also see awk for more options)
 
->cut -d "\t" samplefile
+`cut -d "\t" samplefile`
 
 9) Let's Concatenates files. This is mostly useful when different chromosomes files come in different files and you need to cat them one by one.
-> wc samplefile 
+
+`wc samplefile`
 first count the lines in the current file
 
-> cat samplefile samplefile > samplefile_new
+`cat samplefile samplefile > samplefile_new`
 now we concenate the sample file twice
 
-> wc samplefile_new
+`wc samplefile_new`
 
 We have doubled the lines, Great!
 
 10) Displays the online manual. 
 
->man cat
+`man cat`
 
 11) Clears the screen.
 
-> clear 
+`clear` 
 
 12) Let's see what we typed this session 
 
-> history
+`history`
 
 13) Exits the shell or your current session
 
-> exit/logout 
+`exit/logout`
 
