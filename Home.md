@@ -8,13 +8,13 @@ In this hands-on practice we will introduce the Linux/Bash environment and basic
 
 Before the course hands-on training session you should have a proper linux application/operation system that's up and running.
 
-1)If you're using MAC OS/X (apple) computer it already has an *NIX type operation system. So just type terminal in the search. When a white/black terminal pops-up just type ssh userX@46.221.3.123  -p 2222 and when the system asks it wants to add this to your known list you should type yes and then you should type the password you received in the email and your user number instead of X.
+1) If you're using MAC OS/X (apple) computer it already has an *NIX type operation system. So just type terminal in the search. When a white/black terminal pops-up just type ssh userX@46.221.3.123  -p 2222 and when the system asks it wants to add this to your known list you should type yes and then you should type the password you received in the email and your user number instead of X.
 
 NOTE:When you're typing the password, cursor won't be moving and it will be like you're not typing (empty field)! Despite that, please just keep writing the password anyway,hit enter and you will be inside the course's server! Well done! If it is working then just type logout and we'll cover all the other basics in the course session later.
 
 example: user1@46.221.3.123 -p 2222
 
-2)If you're using Windows10 in a computer, then you should be able to download a free application from microsoft market which is called ubuntu terminal.
+2) If you're using Windows10 in a computer, then you should be able to download a free application from microsoft market which is called ubuntu terminal.
 https://ubuntu.com/tutorials/ubuntu-on-windows#1-overview
 
 if it not working properly, then troubleshooting video is here
