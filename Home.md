@@ -10,7 +10,7 @@ Before the course hands-on training session you should have a proper linux appli
 
 1)If you're using MAC OS/X (apple) computer it already has an *NIX type operation system. So just type terminal in the search. When a white/black terminal pops-up just type ssh userX@46.221.3.123  -p 2222 and when the system asks it wants to add this to your known list you should type yes and then you should type the password you received in the email and your user number instead of X.
 
-NOTE:When you're typing the password, cursor won't be moving and it will be like you're not typing (empty field)! Despite that, please just keep writing the password anyway and hit enter and you will be inside the course's server! Well done! If it is working then just type logout and we'll cover all the other basics in the course session later.
+NOTE:When you're typing the password, cursor won't be moving and it will be like you're not typing (empty field)! Despite that, please just keep writing the password anyway,hit enter and you will be inside the course's server! Well done! If it is working then just type logout and we'll cover all the other basics in the course session later.
 
 example: user1@46.221.3.123 -p 2222
 
@@ -22,7 +22,7 @@ https://youtu.be/Cvrqmq9A3tA
 
 Other options for using terminal from your windows computers are downloading Terminus https://eugeny.github.io/terminus/
 
-*Ok if you installed and ubuntu application and it's running.  When a black terminal pops-up just type ssh userX@46.221.3.123  -p 2222 and when the system asks it wants to add this to your known list you should type yes and then you should type the password you received in the email and your user number instead of X.
+*Ok now you've installed ubuntu application and it's running. Just open the application and when a black terminal pops-up just type ssh userX@46.221.3.123  -p 2222 and when the system asks it wants to add this to your known list you should type yes and then you should type the password you received in the email and your user number instead of X.
 
 NOTE:When you're typing the password, cursor won't be moving and it will be like you're not typing (empty field)! Despite that, please just keep writing the password anyway and hit enter and you will be inside the course's server! Well done! If it is working then just type logout and we'll cover all the other basics in the course session later.
 
