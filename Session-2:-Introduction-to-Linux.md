@@ -14,6 +14,7 @@ password: your given password
 3)Ok now, we are inside the course's server. Let's see what's inside. 
 
 >ls
+
 This shows the listing in your own home folder
 
 4)
