@@ -33,7 +33,36 @@ This Changes the current directory.
 5) You need to see the current working directory 
 
 >pwd
-• pwd - Displays the present working directory.
+
+This Displays the present working directory.
+
+6) to inspect an inside of a file
+
+>head samplefile
+
+lists the first 10 lines of a particular file
+
+>tail samplefile
+
+lists the last 10 lines of a particular file
+
+7)other options to inspect an inside of a file 
+
+>more samplefile
+
+OR
+
+>less -S sample file
+
+*this is more excel look, right?
+
+8) to select one column from file (also see awk for more options)
+
+>cut -d "\t" samplefile
+
+
+
+
 • cat - Concatenates and displays files.
 • echo - Displays arguments to the screen.
 • man - Displays the online manual.
