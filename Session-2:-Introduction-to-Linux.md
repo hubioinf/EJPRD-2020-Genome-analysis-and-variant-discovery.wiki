@@ -94,19 +94,25 @@ now we concenate the sample file twice
 
 We have doubled the lines, Great!
 
-10) Displays the online manual. 
+10) Find a pattern with grep
+
+`grep 5747 samplefile`
+
+This greps the line(s) that has this pattern. Very useful when you have millions of lines in a file!
+
+11) Displays the online manual. 
 
 `man cat`
 
-11) Clears the screen.
+12) Clears the screen.
 
 `clear` 
 
-12) Let's see what we typed this session 
+13) Let's see what we typed this session 
 
 `history`
 
-13) Exits the shell or your current session
+14) Exits the shell or your current session
 
 `exit/logout`
 
