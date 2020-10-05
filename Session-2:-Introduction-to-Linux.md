@@ -13,21 +13,21 @@ password: your given password
 
 3) Ok now, we are inside the course's server. Let's see what's inside. 
 
->ls
+`ls`
 
 This Lists directory contents in your home folder
 we have a file "samplefile"
 
 4) Now let's go back one folder
->cd ..
+`cd ..`
 
 and then one more 
 
->cd ..
+`cd ..`
 
 and now let's go back to your own folder
 
->cd home/userX
+`cd home/userX`
 
 This Changes the current directory.
 
