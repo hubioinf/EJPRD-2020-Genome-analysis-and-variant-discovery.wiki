@@ -157,8 +157,9 @@ Visualise the sam file:
 
 `less mysample.sam`
 
-`/softw/samtools/samtools view -h mysample.sam | less`
+`/softw/samtools/samtools view -h mysample.sam > viewsam`
 
+`less viewsam`
 --------------------------------------------------------------------
 
 **Step 3: Convert alignment file to a binary file (sam to bam):**
@@ -167,8 +168,9 @@ Visualise the sam file:
 
 Visualise the bam file:
 
-`/softw/samtools/samtools view -h mysample.bam | less`
+`/softw/samtools/samtools view -h mysample.bam > viewbam`
 
+`less viewbam`
 --------------------------------------------------------------------
 
 **Step 4: Sort and index the bam file:**
@@ -212,6 +214,8 @@ Visualise the bam file:
 
 **Output:** mysample.filtered.vcf
 
-`grep PASS mysample.filtered.vcf | less`
+`grep PASS mysample.filtered.vcf > filteredvariants`
+
+`less filteredvariants`
 
 
