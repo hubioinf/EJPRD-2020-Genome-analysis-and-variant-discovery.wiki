@@ -18,7 +18,7 @@ password: your given password
 This Lists directory contents in your home folder
 we have a file "samplefile"
 
-4) Now let's go back one folder
+4) Now let's go up/back one folder
 `cd ..`
 
 and then one more 
