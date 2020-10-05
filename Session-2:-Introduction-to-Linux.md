@@ -79,7 +79,8 @@ now we're back to displaying only one file (samplefile)
 
 8) To select one column from file (also see awk for more options)
 
-`cut -d "\t" samplefile`
+`a)cut -f2 samplefile > a`
+`b)head a`
 
 9) Let's Concatenates files. This is mostly useful when different chromosomes files come in different files and you need to cat them one by one.
 
