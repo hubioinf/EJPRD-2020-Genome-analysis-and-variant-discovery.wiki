@@ -1,38 +1,39 @@
 # **Welcome to the genome analysis and variant discovery workshop in EJPRD 2020!**
 ****
 
-In this hands-on practice we will introduce the Linux/Bash environment and basic commands including listing, copying and moving the files. Next, we will present the file formats that are used to store the raw and intermediate Next Generation Sequencing files as well as genomic variant data. We will demonstrate how to analyze the raw genome sequence data including the quality control, mapping to the reference genome and genomic variant discovery steps.
+In this hands-on practice, we will introduce the Linux/Bash environment and basic commands including listing, copying, and moving the files. Next, we will present the file formats that are used to store the raw and intermediate Next Generation Sequencing files as well as genomic variant data. We will demonstrate how to analyze the raw genome sequence data including the quality control, mapping to the reference genome, and genomic variant discovery steps.
 
 ## **Prerequisites** 
 (if you have questions/facing problems about this just e-mail me! idilyet@gmail.com)
 
-Before the course hands-on training session you should have a proper linux application/operation system that's up and running.
+Before the course hands-on training session you should have a proper Linux application/operating system that's up and running.
 
-1) If you're using MAC OS/X (apple) computer it already has an *NIX type operation system. So just type terminal in the search. When a white/black terminal pops-up just type ssh userX@46.221.3.123  -p 2222 and when the system asks it wants to add this to your known list you should type yes and then you should type the password you received in the email and your user number instead of X.
+1) If you're using MAC OS/X (Apple) computer it already has a *NIX type operating system. So just type terminal in the search. When a white/black terminal pops-up just type ssh userX@46.221.3.123  -p 2222 and when the system asks it wants to add this to your known list you should type yes and then you should type the password you received in the email and your user number instead of X.
 
-NOTE:When you're typing the password, cursor won't be moving and it will be like you're not typing (empty field)! Despite that, please just keep writing the password anyway,hit enter and you will be inside the course's server! Well done! If it is working then just type logout and we'll cover all the other basics in the course session later.
+NOTE: When you're typing the password, the cursor won't be moving and it will be like you're not typing (empty field)! Despite that, please just keep writing the password anyway, hit enter and you will be inside the course's server! Well done! If it is working then just type logout and we'll cover all the other basics in the course session later.
 
 example: user1@46.221.3.123 -p 2222
 
-2) If you're using Windows10 in a computer, then you should be able to download a free application from microsoft market which is called ubuntu terminal.
+2) If you're using Windows10 in a computer, then you should be able to download a free application from the Microsoft market which is called Ubuntu terminal.
+
 https://ubuntu.com/tutorials/ubuntu-on-windows#1-overview
 
-if it not working properly, then troubleshooting video is here
+if it not working properly, then the troubleshooting video is here
 https://youtu.be/Cvrqmq9A3tA 
 
-Other options for using terminal from your windows computers are downloading Terminus https://eugeny.github.io/terminus/
+Other options for using the terminal from your windows computers are downloading Terminus https://eugeny.github.io/terminus/
 
 *Ok now you've installed ubuntu application and it's running. Just open the application and when a black terminal pops-up just type ssh userX@46.221.3.123  -p 2222 and when the system asks it wants to add this to your known list you should type yes and then you should type the password you received in the email and your user number instead of X.
 
-NOTE:When you're typing the password, cursor won't be moving and it will be like you're not typing (empty field)! Despite that, please just keep writing the password anyway and hit enter and you will be inside the course's server! Well done! If it is working then just type logout and we'll cover all the other basics in the course session later.
+NOTE: When you're typing the password, the cursor won't be moving and it will be like you're not typing (empty field)! Despite that, please just keep writing the password anyway and hit enter and you will be inside the course's server! Well done! If it is working then just type logout and we'll cover all the other basics in the course session later.
 
 example: user2@46.221.3.123 -p 2222
 
-3) If you're already using one of the linux distributions as your main operation system (red hat, ubuntu, centos etc.) then you can use terminal right away.
+3) If you're already using one of the Linux distributions as your main operating system (red hat, ubuntu, centos etc.) then you can use terminal right away.
 
 When a black terminal pops-up just type ssh userX@46.221.3.123  -p 2222 and when the system asks it wants to add this to your known list you should type yes and then you should type the password you received in the email and your user number instead of X.
 
-NOTE: When you're typing the password, cursor won't be moving and it will be like you're not typing (empty field)! Despite that, please just keep writing the password anyway and hit enter and you will be inside the course's server! Well done! If it is working then just type logout and we'll cover all the other basics in the course session later.
+NOTE: When you're typing the password, the cursor won't be moving and it will be like you're not typing (empty field)! Despite that, please just keep writing the password anyway and hit enter and you will be inside the course's server! Well done! If it is working then just type logout and we'll cover all the other basics in the course session later.
 
 example: user3@46.221.3.123 -p 2222
 
@@ -54,7 +55,7 @@ example: user3@46.221.3.123 -p 2222
 
 **17:00-17:30** Introduction to NGS & Data types
 
-**17:30-18:30** Read mapping and variant genotypingy in next generation sequencing data
+**17:30-18:30** Read mapping and variant genotyping in next-generation sequencing data
 
 
 ## **Instructors**
