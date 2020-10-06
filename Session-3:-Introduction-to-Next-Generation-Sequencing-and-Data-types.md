@@ -22,7 +22,11 @@ head -50 single_end_data.fastq
 
 tail -50 single_end_data.fastq | head -10
 
-6. Now we used head command to view lines from 50 to 60 from the data 'single_end_data.fastq' and that should be 10 lines. We use '|' (pipe) when the output of each process directly works as input for the next one.  
+6. Now we used head command to view lines from 50 to 60 from the data 'single_end_data.fastq' and that should be 10 lines. We use '|' (pipe) when the output of each process directly works as input for the next one. We are now ready to perform a quality control.
+
+/softw/FastQC/fastqc /home/data/single_end_data.fastq
+
+7. The results of quality control is in 'single_end_data_fastqc.html'. You can download this file in your computer and open in a web browser like Google Chrome. You will see a document that is made up of different sections. Do not try to download this file into your computer. Visit 'https://www.bioinformatics.babraham.ac.uk/projects/fastqc/good_sequence_short_fastqc.html' for an example instead.
 
 
 
