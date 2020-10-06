@@ -50,7 +50,7 @@ _**-rw-r--r-- 1 gulsah users **96M** Sep 30 08:50 mysample_2.fastq**_
 
 * Copy the files to your home directory:
 
-`cp /home/data/*.fastq ./`
+`cp /home/data/mysample*.fastq ./`
 
 *List the files in your home directory:
 
