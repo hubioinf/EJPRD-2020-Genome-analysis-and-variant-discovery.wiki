@@ -98,7 +98,7 @@ _**hs37d5_chr22.fa**_
 
 **bwa:** /softw/bwa/bwa
 
-**samools: ** /softw/samtools/samtools
+**samools:** /softw/samtools/samtools
 
 **picard:** /softw/picard.jar
 
@@ -138,6 +138,7 @@ hs37d5_chr22.fa.fai
 hs37d5_chr22.fa.sa
 
 mysample_1.fastq
+
 mysample_2.fastq
 
 --------------------------------------------------------------------
