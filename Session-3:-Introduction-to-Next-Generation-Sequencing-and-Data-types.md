@@ -52,6 +52,6 @@ tail -50 single_end_data.fastq | head -10
 
 history
 
-14. Now we can close the current session and logout from the server.
+14. Now we can close the current session and log out from the server.
 
 logout
