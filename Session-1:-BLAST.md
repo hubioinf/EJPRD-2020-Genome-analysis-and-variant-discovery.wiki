@@ -60,3 +60,60 @@ Spyder, Python, Biopython, Blast
                     print(hsp.match[0:50] + "...")
             
                     print(hsp.sbjct[0:50] + "...")
+
+
+#### **Protein BLAST**
+1. Import NCBIWWW module:
+
+       from Bio.Blast import NCBIWWW
+
+2. Open fasta formatted file:
+      
+       fasta_protein = open("sequence.fasta").read()
+       print(fasta_protein) 
+
+3. Call qblast function: 
+
+       result_protein = NCBIWWW.qblast("blastp", "nr", fasta_protein)
+
+4. Save results:
+
+       with open("protein_blast.xml", "w") as out_handle:
+
+           out_handle.write(result_protein.read())
+
+       result_protein.close()
+
+5. Open XML:
+
+       result_protein = open("protein_blast.xml")
+
+6. Parse BLAST Result:
+
+       from Bio.Blast import NCBIXML
+
+       blast_protein = NCBIXML.read(result_protein)
+
+       print(blast_protein)
+
+       E_VALUE_THRESH = 1.10e-100
+
+       for alignment in blast_protein.alignments:
+     
+           for hsp in alignment.hsps:
+         
+                if hsp.expect < E_VALUE_THRESH:
+             
+                    print("ALIGNMENT RESULT:")
+            
+                    print("Sequence:", alignment.title)
+             
+                    print("Length:", alignment.length)
+             
+                    print("E value:", hsp.expect)
+             
+                    print(hsp.query[0:50] + "...")
+             
+                    print(hsp.match[0:50] + "...")
+            
+                    print(hsp.sbjct[0:50] + "...")
