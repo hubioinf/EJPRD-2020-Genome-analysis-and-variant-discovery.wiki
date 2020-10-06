@@ -160,7 +160,7 @@ Visualise the sam file:
 
 `/softw/samtools/samtools view -h mysample.sam > viewsam`
 
-`less viewsam`
+`less views`
 --------------------------------------------------------------------
 
 **Step 3: Convert alignment file to a binary file (sam to bam):**
@@ -172,6 +172,8 @@ Visualise the bam file:
 `/softw/samtools/samtools view -h mysample.bam > viewbam`
 
 `less viewbam`
+
+
 --------------------------------------------------------------------
 
 **Step 4: Sort and index the bam file:**
