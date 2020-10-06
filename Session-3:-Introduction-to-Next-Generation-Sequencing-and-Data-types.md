@@ -48,4 +48,10 @@ tail -50 single_end_data.fastq | head -10
 
 /softw/FastQC/fastqc /home/userX/single_end_data_trimmed_fastp.fastq 
 
-13. Just download the FastQC report for the final data 'single_end_data_trimmed_fastp_fastqc.html' 
+13. Just download the FastQC report for the final data 'single_end_data_trimmed_fastp_fastqc.html'. Let's see what we typed in this session.
+
+history
+
+14. Now we can close the current session and logout from the server.
+
+logout
