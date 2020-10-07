@@ -36,7 +36,7 @@ head -n50 single_end_data.fastq
 
 /softw/FastQC/fastqc /home/userX/single_end_data.fastq
 
-9. The results of quality control is in 'single_end_data_fastqc.html'. You will not download the original 'html' file to your computer on this course. You can download and have a look at the pdf built version in the link below:
+9. The results of quality control is in 'single_end_data_fastqc.html'. You will not download the original 'html' file to your computer on this course. You can download the pdf file via the link below or have a look at it by opening a new tab with right-click.
 
 https://github.com/hubioinf/EJPRD-2020-Genome-analysis-and-variant-discovery/blob/master/single_end_data_fastqc.pdf
 
@@ -54,7 +54,7 @@ Download the pdf file above to your computer or just click the link and view it 
 
 /softw/FastQC/fastqc /home/userX/single_end_data_trimmed_fastp.fastq 
 
-13. The results of the quality control for the preprocessed fastq file is in 'single_end_data_trimmed_fastp_fastqc.html'. You will not download the original 'html' file to your computer again. You can download and have a look at the pdf built version in the link below:
+13. The results of the quality control for the preprocessed fastq file is in 'single_end_data_trimmed_fastp_fastqc.html'. You will not download the original 'html' file to your computer again. You can download the pdf file via the link below or have a look at it by opening a new tab with right-click.
 
 https://github.com/hubioinf/EJPRD-2020-Genome-analysis-and-variant-discovery/blob/master/single_end_data_trimmed_fastp_fastqc.pdf
 
