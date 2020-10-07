@@ -4,7 +4,7 @@
 In this hands-on practice, we will introduce the Linux/Bash environment and basic commands including listing, copying, and moving the files. Next, we will present the file formats that are used to store the raw and intermediate Next Generation Sequencing files as well as genomic variant data. We will demonstrate how to analyze the raw genome sequence data including the quality control, mapping to the reference genome, and genomic variant discovery steps.
 
 ## **Prerequisites** 
-(if you have questions/facing problems about this part just e-mail me! idilyet@gmail.com)
+(if you have questions/facing problems with this part, just e-mail me! idilyet@gmail.com)
 
 Before the course hands-on training session you should have a proper Linux application/operating system that's up and running.
 
@@ -14,7 +14,7 @@ NOTE: When you're typing the password, the cursor won't be moving and it will be
 
 example: user1@46.221.3.123 -p 2222
 
-2) If you're using Windows10 in a computer, then you should be able to download a free application from the Microsoft market which is called Ubuntu terminal.
+2) If you're using Windows10 in a computer, then you should be able to download a free application from the Microsoft market which is called the Ubuntu terminal.
 
 https://ubuntu.com/tutorials/ubuntu-on-windows#1-overview
 
@@ -29,7 +29,7 @@ NOTE: When you're typing the password, the cursor won't be moving and it will be
 
 example: user2@46.221.3.123 -p 2222
 
-3) If you're already using one of the Linux distributions as your main operating system (red hat, ubuntu, centos etc.) then you can use terminal right away.
+3) If you're already using one of the Linux distributions as your main operating system (red hat, ubuntu, centos, etc.) then you can use terminal right away.
 
 When a black terminal pops-up just type ssh userX@46.221.3.123  -p 2222 and when the system asks it wants to add this to your known list you should type yes and then you should type the password you received in the email and your user number instead of X.
 
