@@ -2,10 +2,10 @@
 
 In this session, we will learn the Linux command line.
 
-1) Open the terminal application in your computer. For this you should have completed the Prerequisites task.
+1) Open the terminal application on your computer. For this, you should have completed the Prerequisites task.
  https://github.com/hubioinf/EJPRD-2020-Genome-analysis-and-variant-discovery/wiki
 
-2) You already recevied your user number and relevant password in your email. (user1, user2 etc.)
+2) You already received your user number and relevant password in your email. (user1, user2 etc.)
 
 example: ssh userX@46.221.3.123 -p 2222 
 
@@ -67,7 +67,7 @@ now we have 2 samplefiles with different names
 
 *you can also copy the file to a different location
 
-*Please do not use move (mc) unless you need to. 
+*Please do not use move (mv) unless you need to. 
 
 This might cause corruption when moving to a new location w/o back-up!
 
@@ -75,7 +75,7 @@ This might cause corruption when moving to a new location w/o back-up!
 
 `a) rm samplefile2`
 
-*please be careful while using remove because there's no turning back from this. DO NOT USE rm and * together ever. For removing folders you need to use rm -rf
+*Please be careful while using remove because there's no turning back from this. DO NOT USE rm and * together ever. For removing folders you need to use rm -rf
 
 `b) ls`
 
@@ -89,7 +89,7 @@ now we're back to displaying only one file (samplefile)
 9) Let's Concatenates files. This is mostly useful when different chromosomes files come in different files and you need to cat them one by one.
 
 `wc samplefile`
-first count the lines in the current file
+first, count the lines in the current file
 
 `cat samplefile samplefile > samplefile_new`
 now we concatenate the sample file twice
@@ -112,7 +112,7 @@ This greps the line(s) that has this pattern. Very useful when you have millions
 
 `clear` 
 
-13) Let's see what we typed this session 
+13) Let's see what we typed in this session 
 
 `history`
 
