@@ -37,7 +37,8 @@ head -n50 single_end_data.fastq
 /softw/FastQC/fastqc /home/userX/single_end_data.fastq
 
 9. The results of quality control is in 'single_end_data_fastqc.html'. You will not download this file on your computer on this course. 
-https://github.com/hubioinf/EJPRD-2020-Genome-analysis-and-variant-discovery/blob/master/single_end_data_fastqc.html
+
+https://github.com/hubioinf/EJPRD-2020-Genome-analysis-and-variant-discovery/blob/master/single_end_data_fastqc.pdf
 
 and open it in a web browser like Google Chrome. You will see a document that is made up of different sections. Do not try to download this file into your computer. Visit 'https://www.bioinformatics.babraham.ac.uk/projects/fastqc/good_sequence_short_fastqc.html' for an example.
 
