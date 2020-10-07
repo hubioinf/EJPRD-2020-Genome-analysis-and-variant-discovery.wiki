@@ -36,17 +36,17 @@ head -n50 single_end_data.fastq
 
 /softw/FastQC/fastqc /home/userX/single_end_data.fastq
 
-9. The results of quality control is in 'single_end_data_fastqc.html'. You will not download this file on your computer on this course. 
+9. The results of quality control is in 'single_end_data_fastqc.html'. You will not download the original 'html' file to your computer on this course. You can download and have a look at the pdf built version in the link below:
 
 https://github.com/hubioinf/EJPRD-2020-Genome-analysis-and-variant-discovery/blob/master/single_end_data_fastqc.pdf
 
-and open it in a web browser like Google Chrome. You will see a document that is made up of different sections. Do not try to download this file into your computer. Visit 'https://www.bioinformatics.babraham.ac.uk/projects/fastqc/good_sequence_short_fastqc.html' for an example.
+Download the pdf file above to your computer or just click the link and view it on this tab instead. You will see a document that is made up of different sections. You may also visit 'https://www.bioinformatics.babraham.ac.uk/projects/fastqc/good_sequence_short_fastqc.html' for the FastQC report of a good quality NGS sequence.
 
-10. Let's assume
+10. As you can see in the histogram under the 'Per base sequence quality' tab (Page 2), quality scores for the last 220 nucleotides are under Q30. We will now fix this issue with 'FASTX-Toolkit'.
 
-/softw/fastx_toolkit-0.0.14/src/fastx_trimmer/fastx_trimmer -l 220 -f 4 -i /home/userX/single_end_data.fastq -o /home/can/single_end_data_trimmed.fastq
+/softw/fastx_toolkit-0.0.14/src/fastx_trimmer/fastx_trimmer -l 220 -i /home/userX/single_end_data.fastq -o /home/UserX/single_end_data_trimmed.fastq
 
-11. In the command above, [-f ] refers to the first base to keep, and [-l ] refers to the last base to keep. Also [-i ] and indicated the input and [-o ] specifies the output file. We are trimming the first 4 and the last 220 nucleotides for this example since these are low quality reads. In this step, we will use a different tool that is designed to provide fast all-in-one preprocessing for fastq files. This tool is called 'fastp' and counts total reads and bases as well as Q20 and Q30 bases. 'fastp' tool also eliminates low quality and short reads with adapters. It also removes PCR duplicates for better data quality. Let's try this one-line command!
+11. In the command above, [-l ] refers to the last base to keep. Also [-i ] indicates the input and [-o ] specifies the output file. We are trimming the last 220 nucleotides for this example since these are low quality reads. In this step, we will use a second tool that is designed to provide a fast all-in-one preprocessing for fastq files. This tool is called 'fastp' and it counts total reads and nucleotides as well as Q20 and Q30 bases. 'fastp' tool also eliminates low quality and short reads with adapters. Besides, it removes PCR duplicates for better data quality. Let's try the command!
 
 /softw/fastp -i /home/userX/single_end_data_trimmed.fastq -o /home/userX/single_end_data_trimmed_fastp.fastq
 
@@ -54,7 +54,11 @@ and open it in a web browser like Google Chrome. You will see a document that is
 
 /softw/FastQC/fastqc /home/userX/single_end_data_trimmed_fastp.fastq 
 
-13. Just download the FastQC report for the final data 'single_end_data_trimmed_fastp_fastqc.html'. Let's see what we typed in this session.
+13. The results of the quality control for the preprocessed fastq file is in 'single_end_data_trimmed_fastp_fastqc.html'. You will not download the original 'html' file to your computer again. You can download and have a look at the pdf built version in the link below:
+
+https://github.com/hubioinf/EJPRD-2020-Genome-analysis-and-variant-discovery/blob/master/single_end_data_trimmed_fastp_fastqc.pdf
+
+Download the pdf file above to your computer or just click the link and view it on this tab instead. Now compare the first report with the new one. Let's see what we typed in this session.
 
 history
 
