@@ -40,7 +40,11 @@ head -n50 single_end_data.fastq
 
 https://github.com/hubioinf/EJPRD-2020-Genome-analysis-and-variant-discovery/blob/master/single_end_data_fastqc.pdf
 
-Download the pdf file above to your computer or just click the link and view it on this tab instead. You will see a document that is made up of different sections. You may also visit 'https://www.bioinformatics.babraham.ac.uk/projects/fastqc/good_sequence_short_fastqc.html' for the FastQC report of a good quality NGS sequence.
+Download the pdf file above to your computer or just click the link and view it on this tab instead. You will see a document that is made up of different sections. You may also visit
+
+'https://www.bioinformatics.babraham.ac.uk/projects/fastqc/good_sequence_short_fastqc.html'
+
+for the FastQC report of a good quality NGS sequence.
 
 10. As you can see in the histogram under the 'Per base sequence quality' tab (Page 2), quality scores for the last 220 nucleotides are under Q30. We will now fix this issue with 'FASTX-Toolkit'.
 
