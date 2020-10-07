@@ -38,7 +38,7 @@ Spyder, Python, Biopython, Blast
        blast_record_nucleotide= NCBIXML.read(result_nucleotide)
 
 
-       E_VALUE_THRESH = 1.0e-100
+       E_VALUE_THRESH = 0.00001
 
 
        for alignment in blast_record_nucleotide.alignments:
@@ -96,7 +96,7 @@ Spyder, Python, Biopython, Blast
 
        print(blast_protein)
 
-       E_VALUE_THRESH = 1.10e-100
+       E_VALUE_THRESH = 0.00001
 
        for alignment in blast_protein.alignments:
      
