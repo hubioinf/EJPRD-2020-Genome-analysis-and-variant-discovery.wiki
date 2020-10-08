@@ -28,7 +28,7 @@ gunzip single_end_data.fastq.gz
 
 ls
 
-7. Now we see that .gz extent is gone. The name of the NGS data should be like 'single_end_data.fastq'. Let's see how fastq files look like.
+7. Now we see that .gz extension is gone. The name of the NGS data should be like 'single_end_data.fastq'. Let's see how fastq files look like.
 
 head -n50 single_end_data.fastq 
 
