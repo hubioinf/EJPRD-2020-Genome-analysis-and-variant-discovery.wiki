@@ -37,6 +37,10 @@ NOTE: When you're typing the password, the cursor won't be moving and it will be
 
 example: user3@46.221.3.123 -p 2222
 
+#### Prerequisites for Blast
+
+Please save "sequence.fasta" and "sequence_nucleotide.fasta" to your computer before starting the BLAST session. 
+
 ## **Date and Place**
 
 **Date:** 12 October 2020
